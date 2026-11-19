@@ -26,6 +26,7 @@ without the `anthropic-skills:` prefix and wins when they disagree.
 | React / Next.js | `vercel-composition-patterns/` | `anthropic-skills:vercel-composition-patterns` (uploaded 29 Sep 2026; Vercel, MIT, imported as is 29 Sep 2026) |
 | Postgres (Neon) | `neon/` | `anthropic-skills:neon` (uploaded 29 Sep 2026; Neon, Apache 2.0, imported as is 29 Sep 2026) |
 | Postgres (Neon) | `neon-postgres/` | `anthropic-skills:neon-postgres` (uploaded 29 Sep 2026; Neon, Apache 2.0, imported as is 29 Sep 2026) |
+| Ecommerce | `smootify-project/` | none |
 
 ## Webflow official skills (vendored 29 Sep 2026)
 
