@@ -304,6 +304,10 @@ Recommendations: smootify-product[data-id="related"][data-parent-id = CMS Shopif
 | Webflow MCP style API refused a CSS custom property | `--name` properties are rejected. Put them in the site's global embed, or set them in the Designer style panel |
 | A popover panel landed in the middle of the window | Popovers sit in the top layer, so `absolute` inside the navbar no longer works. Give the panel `position: fixed` with its own top, right, margin 0 and bottom auto |
 | Focus the search field when its popover opens | The Webflow API reserves `autofocus`. Add a capture-phase `toggle` listener on `document` (outside the ready gate) that focuses `input[name="query"]` when the panel's `newState` is `open` |
+| Cart panel pops (scale) instead of sliding | 2.0 animates the cart dialog's first child with a scale and fade by default, on top of any CSS slide. Set `window.cartInAnimation`, `cartInAnimationSettings`, `cartOutAnimation` and `cartOutAnimationSettings` before the cart mounts, e.g. in `{x:['100%','0%']}`, out `{x:['0%','100%']}`. Put the background on the panel (the first child), not the dialog |
+| A cart button elsewhere in the page does nothing | Smootify only binds `button[data-action=open-cart]` inside its own `smootify-cart` element. For triggers outside it, call `document.querySelector('smootify-cart').open()` from a click listener |
+| Page went inert on tablet or phone, nothing visible | The cart or search sat in a container that is `display: none` at that breakpoint. The modal dialog opens at 0x0 and blocks the page. Keep the container rendered (absolute, 0x0, overflow hidden) and hide only the triggers |
+| Selected size button had no fill | A combo that sets `background-color: transparent` on a button reset beat the base class's `.is-active` fill. Put the transparent reset on the base class, or keep it off the combo |
 
 ## 11. Launch standard: domains, checkout and static pages (agreed 19 Nov 2026)
 
