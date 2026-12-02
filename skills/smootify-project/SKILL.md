@@ -43,7 +43,7 @@ sold elsewhere. Report the verdict and the gaps to the user; draft the gap messa
 | Install Headless (storefront, all Storefront API permissions), Smootify, Search & Discovery if filters | Claude, after the user says yes in the main chat |
 | Duplicate the org's Client-First starter as `Smootify <Project> Test`, set the webflow.io sub-domain | Claude |
 | Smootify dashboard: Choose the site > Connect Webflow > Authorize **one site** (pop-up) | **The user** |
-| Build: `senior-web` agent with the brief in `project-process.md` section 3.5 (2.0, plural slugs, test products shaped like the design, webflow.io only) | agent |
+| Build: a build agent with the brief in `project-process.md` section 3.5 (2.0, plural slugs, test products shaped like the design, webflow.io only) | agent |
 | QA: `qa` agent at 1440 / 768 / 390, then fix and QA again | agent |
 | Enter the dev-store password once to test checkout (Online Store > Preferences > Store access) | **The user** |
 | Redirect Theme test (optional): the user uploads the zip (file picker), Claude sets Hostname, bases, custom redirects and tests | both |

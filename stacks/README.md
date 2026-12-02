@@ -13,6 +13,7 @@ the project's `CLAUDE.md` overrides both.
 | `gsap/` | Custom-code motion; skill `gsap`. Webflow motion stays IX3. |
 | `php/` | Modern PHP before the WordPress dialect. |
 | `go/` | Go services and tools. Skill `go-idioms` (review-first). |
+| `storepoint/` | Hosted store locator plus Mapbox; `client-setup-guide.md` is the client-ready requirements and plan prices. |
 | `fivem/` | FiveM roleplay servers in Lua. Five skills in `skills/fivem-*`. |
 
 Every stack folder has a `README.md`, the playbook. Sections: What it is used for,

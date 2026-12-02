@@ -3,7 +3,7 @@
 The order of work for any project where a Webflow site sells through Shopify. Written 19 Nov 2026
 from two test builds run side by side (a drinks brand and a multi-brand apparel store). Each step
 says who does it: **The user** (account, money, identity and sign-in steps Claude never does),
-**Claude** (main session), or an **agent** (`senior-web` builds, `qa` checks, read-only research
+**Claude** (main session), or an **agent** (a build agent builds, a QA agent checks, read-only research
 agents audit).
 
 Read with: `general-setup.md` (markup, gotchas, launch standard in section 11), `docs-digest.md`
@@ -61,7 +61,7 @@ Raise gaps with the designer before the build starts.
 4. **Smootify project.** Dashboard > Choose the site > Connect Webflow > Authorize: pick
    **one site only**. The OAuth window is a pop-up Claude cannot reach. The Smootify account should
    be the agency's shared work login, with each project shared to the developers.
-5. **Build (senior-web agent).** Brief: functionality and section order must match Figma, looks do
+5. **Build (build agent).** Brief: functionality and section order must match Figma, looks do
    not. Smootify **2.0** with plural CMS slugs `products`, `collections`, `vendors`. Test products in
    the same data shape as the design (options, a sold-out value, two vendors if brands matter), all
    on the Headless channel. Build product template, collection and vendor templates, filters,
