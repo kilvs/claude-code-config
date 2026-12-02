@@ -57,10 +57,9 @@ Follow `project-process.md` sections 4 to 6 and `general-setup.md` section 11. L
 touch DNS, custom domains, store transfers, plans or payments are the user's call each time.
 
 ## 5. Close out
-- Run `records-keeper` at the end of a session that changed the project.
+- Update the project's records at the end of a session that changed the project.
 - New gotchas go in `general-setup.md` (client-free wording); process changes go in
   `project-process.md`. Keep both free of client names: they ship in the shareable build.
-- Drafts to the team follow the org's message rules (clipboard, first person, no colon labels).
 
 ## Changes
 - 19 Nov 2026: created from the first two-store Smootify test.

@@ -65,7 +65,7 @@ Stays synced-only: docs, docx, pdf, pptx, xlsx,
 skill-creator, import-memory.
 
 **Workflow.** Edit here, commit, test in a session. When a version is worth sharing, zip the
-folder and upload it in claude.ai (Settings, Skills) to replace the synced twin, so the team
-and other devices get it. Log what changed and why at the top of the skill's `SKILL.md`
+folder and upload it in claude.ai (Settings, Skills) to replace the synced twin, so other
+devices get it. Log what changed and why at the top of the skill's `SKILL.md`
 under the "Changes" heading, newest first, dated. A skill's stack playbook
 (`stacks/<stack>/README.md`) points at it.
