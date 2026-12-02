@@ -12,6 +12,7 @@ the project's `CLAUDE.md` overrides both.
 | `wordpress/` | Themes and Elementor. Skills: `wordpress-theme-dev`, `wordpress-elementor`. |
 | `gsap/` | Custom-code motion; skill `gsap`. Webflow motion stays IX3. |
 | `php/` | Modern PHP before the WordPress dialect. |
+| `storepoint/` | Hosted store locator plus Mapbox; `client-setup-guide.md` is the client-ready requirements and plan prices. |
 
 Every stack folder has a `README.md`, the playbook. Sections: What it is used for,
 Conventions, Accounts and tools, Gotchas that became rules (dated), Pointers (skills, docs).
