@@ -49,6 +49,7 @@ These apply to every Webflow build unless an org says otherwise:
   (h1 3.5rem to h6 1.25rem, mobile 2.5 to 1.125) and section padding are the defaults. Global
   Styles component keeps one embed; the standard's CSS is appended under comment banners
   (base, grounds, canvas hooks) after the untouched starter code.
+- Component Guide page: every Webflow build, any org, has a `component-guide` page listing every Component and variant, one labelled row per Component (label column, then each variant under a small tag), built and checked there before pages use it, kept current in the same task. Spec: kit builder section 12b. Worked example: the first v3 site's guide (see its build log).
 - Navbar: never the native Webflow Navbar element. Divs, links and real `button`s (DOM `dom_tag: button`), the state helper for state and ARIA, IX3 custom events for motion (interactions skill sections 3 and 8). The Navbar is a Component (group Navigation).
 - Colour primitives (1 Oct 2026, full ramps 4 Oct 2026): every hue is a full 50 to 900 ramp (neutral 0 to 950) anchored on the design file's swatches, the gaps generated in OKLCH; the Theme aliases only the real swatches. No leftover template ramps or starter `default` collection (variables skill sections 2 and 10).
 - Variables (22 Sep 2026): seven collections, Primitives (never bound, hue folders), Theme

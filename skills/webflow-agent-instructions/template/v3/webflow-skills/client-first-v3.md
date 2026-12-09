@@ -84,3 +84,17 @@ Built on the first v3 site and checked on the canvas. Group **Base Elements**, c
 - **API limits** (do these in the Designer): a `headingTag` prop cannot be created, so the Heading's Tag prop is added and bound by hand; a slot prop cannot be renamed (it ships as "Slot"); a definition's slot cannot take starter content through the API (`move_element` and `insert_component_instance` into it both fail), so starter Buttons go in by hand. Filling a slot on a page instance works: `data_component_builder` `insert_in_slot` with the instance id and the slot's display name.
 - An instance picks a variant through its Variant prop: `type: "string"`, value = the variant id.
 
+## 9. Component Guide on a v3 site (9 Dec 2026)
+
+Builder section 12b applies, with the v3 nest (the section class carries the padding) and the site's naming rule. As built on the first v3 site:
+
+```
+section_guide-[group]          ← padding bound to Section Padding and global padding
+└─ container-large
+   └─ guide-[group]_content    ← flex column, gap large, align stretch
+      ├─ guide_title
+      └─ guide_row ×n          ← guide_row-label + guide_row-list
+         └─ guide_item ×n      ← guide_tag + the instance
+```
+
+The starter `Template / Section` instance (`section_rename`) left on the guide page is a delete candidate for the site owner, like the other starter samples.

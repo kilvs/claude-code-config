@@ -195,6 +195,35 @@ Build every block that could repeat as if it will become a Component, because it
 
 API notes: the element builder lists a `ComponentSlot` type for creating a slot inside a definition (build with `scope_component_id`; verify it on the canvas). `create_prop` has no slot type. An instance picks a variant through its Variant prop (value = the variant id, `base` for the base).
 
+## 12b. Component Guide page (9 Dec 2026)
+
+Every build gets a **Component Guide** page (slug `component-guide`), created with the first Component and kept current: a new Component or variant goes on the guide in the same task. Components are built and checked there first, then placed on pages. It is the catalogue the site owner and the next builder read.
+
+```
+page-wrapper
+├─ Global Styles · Navbar               ← as on every page
+├─ main-wrapper
+│  └─ guide_[group]_section             ← one per component group: base, cards, sections…
+│     └─ padding-section-medium
+│        └─ padding-global
+│           └─ container-large
+│              └─ guide_[group]_content ← flex column, gap large, align stretch
+│                 ├─ guide_title        ← the group name ("Base Elements")
+│                 └─ guide_row ×n       ← one per Component
+│                    ├─ guide_row_label ← Component name
+│                    └─ guide_row_list  ← flex column, gap medium
+│                       └─ guide_item ×n ← one per variant: flex column, gap xtiny, align start
+│                          ├─ guide_tag ← variant name, "(base)" on the base variant
+│                          └─ [Component instance set to that variant]
+└─ Footer · Global Scripts
+```
+
+- `guide_row` is a grid: a 10rem label column and the list, one column from Tablet down, a 1px top border on a Theme border token, padding-top large. Every guide class binds tokens like any other class; a guide-only tweak is a `guide_item is-*` combo (`is-image` caps an image sample's width).
+- Every variant is shown, in scale order (H1 to H6, XLarge to Tiny) or base first. Samples carry the design's real copy and a real uploaded image with alt text, never an empty image or lorem ipsum.
+- Slots are shown filled (Button Group with a Primary and a Secondary button). Global Components (Navbar, Footer) are shown by the page's own instances; Section Components get their own `guide_sections_section`, one item per variant.
+- Nothing loose in `main-wrapper`: a test instance dropped on the guide is moved into its row, not left beside it.
+- The guide is a working page, not a public one: before launch it is drafted, passworded or excluded from search and the sitemap, as the site owner chooses.
+
 ## 13. SVG: image or Custom Element
 
 Assess every SVG before it enters the site, including SVGs built in a Vercel preview and ported across. Read the source's CSS, keyframes, transitions, hover states and scripts for anything that targets the SVG or one of its children.
