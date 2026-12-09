@@ -86,14 +86,14 @@ Built on the first v3 site and checked on the canvas. Group **Base Elements**, c
 
 ## 9. Component Guide on a v3 site (9 Dec 2026)
 
-Builder section 12b applies, with the v3 nest (the section class carries the padding) and the site's naming rule. As built on the first v3 site:
+Builder section 12b applies, with the v3 nest (the section class carries the padding, no padding wrappers) and the site's naming rule (underscore sites: underscores only). As built on the first v3 site:
 
 ```
-section_guide-[group]          ← padding bound to Section Padding and global padding
+guide_[group]_section          ← padding bound to Section Padding and global padding
 └─ container-large
-   └─ guide-[group]_content    ← flex column, gap large, align stretch
+   └─ guide_[group]_content    ← flex column, gap large, align stretch
       ├─ guide_title
-      └─ guide_row ×n          ← guide_row-label + guide_row-list
+      └─ guide_row ×n          ← guide_row_label + guide_row_list
          └─ guide_item ×n      ← guide_tag + the instance
 ```
 
