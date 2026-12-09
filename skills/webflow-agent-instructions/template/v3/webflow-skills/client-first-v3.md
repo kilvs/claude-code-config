@@ -65,3 +65,22 @@ Custom class first, then utilities as combos on top: `home_hero_description text
 5. Add the State classes section to the Style Guide page (builder section 10a).
 6. Rename or replace the starter sample sections; list leftovers as delete candidates, never delete unasked.
 7. Test build one section and check: native Section element, padding bound on the section class, one-class spacing, tokens bound, `theme-dark` switching.
+
+## 8. Base Elements on a v3 site (9 Dec 2026)
+
+Built on the first v3 site and checked on the canvas. Group **Base Elements**, classes `component_[name]`, every value a token unless the design has no token for it.
+
+| Component | Root | Props | Variants |
+|---|---|---|---|
+| Eyebrow | div `component_eyebrow` | Text | none |
+| Heading | Heading `component_heading` with two spans: main text, then `component_heading_accent` | Heading, Accent, Show accent (boolean, bound to the accent span's visibility) | H2 (base), H1, H3 to H6; size, line height, weight and tracking bound to the H-level Typography tokens. Display only if the design has a size above H1 |
+| Description | Paragraph `component_description` | Text | Medium (base), XLarge, Large, Regular, Small, Tiny, each bound to `Font Size/` |
+| Button | Text Link with the starter `button` class (not the Button element, whose `w-button` defaults add padding) | Label, Link | Primary (base), Secondary, plus sizes the design uses |
+| Button Group | div `button-group` with a Component Slot labelled `Slot: Buttons` | the slot | none |
+| Image | Image `component_image` (contain) | Image, Alt text | none |
+
+- **Accent headings.** When the design colours the end of a heading, use the two-span Heading above, not rich text. Text props trim spaces, so `global-styles_custom` gets `.component_heading_accent::before{content:" "}` under a `BASE ELEMENTS` banner (the space collapses at a line start).
+- **Variant classes in embeds.** A variant renders as `class="button w-variant-<variant id>"`. Any embed selector that excludes a variation (`.button:not(.is-secondary)` for a gradient the panel cannot hold) must also exclude the variant class, read off the canvas. Recreating the variant changes the id.
+- **API limits** (do these in the Designer): a `headingTag` prop cannot be created, so the Heading's Tag prop is added and bound by hand; a slot prop cannot be renamed (it ships as "Slot"); a definition's slot cannot take starter content through the API (`move_element` and `insert_component_instance` into it both fail), so starter Buttons go in by hand. Filling a slot on a page instance works: `data_component_builder` `insert_in_slot` with the instance id and the slot's display name.
+- An instance picks a variant through its Variant prop: `type: "string"`, value = the variant id.
+
