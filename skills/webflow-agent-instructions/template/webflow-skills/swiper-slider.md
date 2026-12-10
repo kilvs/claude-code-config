@@ -417,7 +417,7 @@ Order that works (checked 29 Sep 2026):
 2. Build static markup with `data_whtml_builder`; custom attributes survive. Give the CSS in the same call so the classes are created.
 3. **Component version:** Slide Card (group Cards, props Heading, Text, Image, Alt text) inside Slider Slide (group Slots, root carries `slide`, holds `Slot: Content`, variants for width such as Three across and Full width) inside Slider (group Global, root carries `component`, track holds `Slot: Slides`, props Loop, Free drag, Autoplay, Show arrows, Show dots). Transform from the inside out with `transform_element_to_component`, add slots with the element builder type `ComponentSlot` and `scope_component_id`, name them with `set_display_name`.
 4. Fill slots on the page instance with `data_component_builder` `insert_in_slot`; nested slots work in one call by display name (`Slot: Content`).
-5. **CMS version:** element builder type `CMSCollection`, set `source` with `static_json`, add roles and classes to the wrapper, list and item, bind the card props with `binding_source_type: cms`. Sort by a Number `order` field.
+5. **CMS version:** element builder type `CMSCollection`, set `source` with `static_json`, add roles and classes to the wrapper, list and item, bind the card props with `binding_source_type: cms`. Sort by a Number `order` field. A list inside a component definition gets no CMS context through the API (Built For Law, 10th Dec 2026): give the Slider a slot and create the list in the slot on the page with `data_component_builder` `insert_in_slot`. Sort and filter may need the Designer (component-map conflict).
 
 Known limits of the API (do these by hand in the Designer and say so):
 
