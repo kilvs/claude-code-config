@@ -52,7 +52,6 @@ Ask only for what's missing:
 - **Site ID**.
 - **Locale**: `{{SITE_LOCALE}}` / `{{LANG_CODE}}` / `{{SPELLING_VARIANT}}`. For Australian sites: `English (Australia)` / `en-AU` / `Australian English (colour, organise, centre)`.
 - **Owner wording**: the template says "the site owner"; replace with a name if the user wants.
-- **Per-site overrides** (all optional; template defaults are sensible): Primitives ramp names (rename `brand`/`accent` to the real hue, descriptive never role-based), units, container widths (80/64/48rem), section padding values, spam-protection standard (Turnstile/reCAPTCHA/honeypot), breakpoint list, schema types actually needed.
 
 ### 2. Fill placeholders
 
