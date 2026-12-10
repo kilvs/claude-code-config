@@ -61,8 +61,8 @@ Paste inside the embed's style tag, under these banners. It renders on the canva
   position: relative; z-index: 1; display: flex; width: 100%;
   box-sizing: content-box; transition-property: transform;
 }
-/* A slot between the track and the slides takes the track's layout */
-[data-swiper-element="swiper-wrapper"] > :has(> [data-swiper-element="slide"]) {
+/* A slot between the track and the slides takes the track's layout. Never a slide that wraps a nested slide (a CMS item holding a slide Component, BFL 10 Dec 2026) */
+[data-swiper-element="swiper-wrapper"] > :not([data-swiper-element="slide"]):has(> [data-swiper-element="slide"]) {
   display: inherit; grid-template-columns: inherit; gap: inherit; width: 100%;
 }
 [data-swiper-element="slide"] { position: relative; flex-shrink: 0; transition-property: transform; }
