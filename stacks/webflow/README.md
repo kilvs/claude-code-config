@@ -13,6 +13,9 @@ These apply to every Webflow build unless an org says otherwise:
   their old nest and are never migrated) `section-[page]_[element]` >
   `padding-section-*` > `padding-global` > `container-large` > `[page]_[element]_content`; shared pieces `component_*`, variants
   `is-*`. Name by role, no abbreviations, no auto-generated classes.
+- CMS or hand-placed lists (10th Dec 2026): a Component that may show CMS items or a hand-picked set has
+  CMS (base) and Slotted variants, the Collection List inside the definition beside a sibling slot
+  wrapper. Never a Collection List dropped into a slot on the page. Builder section 12c.
 - Use the site's utilities (`heading-style-*`, `text-size-*`, margin and padding). Bare tag when
   a heading needs nothing else. No empty or single-child wrapper divs.
 - Styles live in classes, never in page custom code: the user reviews the Designer canvas, which

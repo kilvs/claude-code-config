@@ -224,6 +224,26 @@ page-wrapper
 - Nothing loose in `main-wrapper`: a test instance dropped on the guide is moved into its row, not left beside it.
 - The guide is a working page, not a public one: before launch it is drafted, passworded or excluded from search and the sitemap, as the site owner chooses.
 
+## 12c. CMS or hand-placed items: CMS and Slotted variants (10 Dec 2026)
+
+A Component that shows a list (slider, card grid, testimonials, logos) and may need either the CMS items or a hand-picked set gets **two variants and two sibling wrappers** inside its definition, never a Collection List dropped into a slot:
+
+```
+component_[name]_section (or the slider root)
+├─ [name]_cms        ← the Collection List lives here, inside the definition
+│  └─ Collection List wrapper > list > item > Card Component (props bound to CMS fields)
+├─ [name]_slotted    ← display: none in the base variant
+│  └─ (same mask/track as the CMS side) > Slot: Cards
+└─ controls (arrows, dots, button row)
+```
+
+1. **Variants:** base **CMS** shows `[name]_cms`; **Slotted** sets `display: none` on `[name]_cms` and `display: block` on `[name]_slotted` (`data_component_variants_tool` > `set_variant_styles`). The Properties panel then shows a Variant choice, not a bare "Slot" that suggests items must be placed by hand.
+2. **The CMS list goes inside the definition.** Create it with `data_element_builder`, type `CMSCollection`, `scope_component_id`, `source` with `static_json`. The API cannot bind its props ("Element is not inside a CMS context"): open the component in the Designer, select the card instance in the list, and connect each prop to its field (purple dot > Connect > collection > field). Read the props back afterwards. Ignore the "suggested props > Review" button; it adds props to the parent.
+3. **Sort and filter** live on the in-component list, so every instance shows the same set. A hand-picked or differently filtered set is the Slotted variant.
+4. **Sliders:** each wrapper has its own `swiper` mask and `swiper-wrapper` track; the kit skips a hidden mask, so only the visible variant mounts. A named config that reads the slides must pick the visible mask the same way (`getClientRects().length`).
+5. **Empty state:** class the list's empty-state block (`[name]_empty`); never leave it on an auto class.
+6. Show both variants on the Component Guide page.
+
 ## 13. SVG: image or Custom Element
 
 Assess every SVG before it enters the site, including SVGs built in a Vercel preview and ported across. Read the source's CSS, keyframes, transitions, hover states and scripts for anything that targets the SVG or one of its children.
