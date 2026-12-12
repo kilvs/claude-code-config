@@ -1,0 +1,32 @@
+# Astro + Sanity playbook
+
+**Status:** learning. Since 13th Dec 2026.
+
+## What it is used for
+Code-built marketing sites where editors want a Webflow-like editor. Every site starts from
+the starter repo (`astro-sanity-starter`); which orgs and clients use it lives in their cards.
+
+## Conventions
+- Start every site from the starter. Its `AGENTS.md` holds the code rules; its README the steps.
+- Page builder: a section is a schema (`sanity/schemaTypes/sections/`) plus an Astro component
+  (`src/components/sections/`), registered in `PageBuilder.astro`.
+- Studio embedded at `/admin`, server output on Vercel, draft mode by signed cookie.
+- Plain CSS tokens in `global.css`, Client-First style class names. No Tailwind.
+- Types from Sanity TypeGen (`npm run typegen`), never hand-written.
+
+## Accounts and tools
+GitHub, Sanity and Vercel accounts come from the org card. Sanity MCP: `https://mcp.sanity.io`.
+Profile table: `general/how-i-work.md`.
+
+## Gotchas that became rules
+| Date | What happened | Rule |
+|---|---|---|
+| 13th Dec 2026 | `@sanity/icons` 5 removed root imports | Import each icon from its path: `@sanity/icons/Cog` |
+| 13th Dec 2026 | `./sanity/schema` resolved to `schema.json` beside the folder | Schema folder is `sanity/schemaTypes` |
+| 13th Dec 2026 | Visual Editing needs server rendering | `output: 'server'`; static output can't preview drafts |
+| 13th Dec 2026 | Stega markers break URLs and class names | `stegaClean()` any string used as an href, class or comparison |
+
+## Pointers
+Official code read: `sanity-io/sanity-astro`
+(apps/movies, apps/observatory), `sanity-template-nextjs-clean`, agent skills in
+`sanity-io/agent-toolkit` (not adopted yet). Docs: https://www.sanity.io/docs/llms.txt.
