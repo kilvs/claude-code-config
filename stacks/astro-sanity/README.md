@@ -14,6 +14,15 @@ the starter repo (`astro-sanity-starter`); which orgs and clients use it lives i
 - Plain CSS tokens in `global.css`, Client-First style class names. No Tailwind.
 - Types from Sanity TypeGen (`npm run typegen`), never hand-written.
 
+## Building from a design
+
+Sanity sites are custom per brand. Before coding from Figma, Paper or any design file, scan every
+page and breakpoint for what repeats: sections and the elements inside them (buttons, cards,
+stats, list items). Sort each into section, object, site setting or collection; repeating items
+become array fields so editors can add, remove and reorder; same structure with a different look
+is an option field, a different structure is a new section. Write the inventory down and confirm
+it before building. Full steps: "Building from a design" in the starter's `AGENTS.md`.
+
 ## Accounts and tools
 GitHub, Sanity and Vercel accounts come from the org card. Sanity MCP: `https://mcp.sanity.io`.
 Profile table: `general/how-i-work.md`.
