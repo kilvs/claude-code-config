@@ -52,6 +52,7 @@ Ask only for what's missing:
 - **Site ID**.
 - **Locale**: `{{SITE_LOCALE}}` / `{{LANG_CODE}}` / `{{SPELLING_VARIANT}}`. For Australian sites: `English (Australia)` / `en-AU` / `Australian English (colour, organise, centre)`.
 - **Owner wording**: the template says "the site owner"; replace with a name if the user wants.
+- **Per-site overrides** (all optional; template defaults are sensible): Primitives ramp names (rename `brand`/`accent` to the real hue, descriptive never role-based), class naming (an org can keep its own `rules/naming.md`, `rules/core-structure.md` and `webflow-skills/client-first-builder.md` in `template/orgs/<org>/` and deploy them in place of the base files), units (rem by default; **px where an org asks for it**: swap the first line of `rules/sizing-and-tokens.md` for the px wording, keep line heights unitless, and add a units note under the H1 of the builder, variables, interactions and swiper-slider skills), container widths (80/64/48rem), section padding values, spam-protection standard (Turnstile/reCAPTCHA/honeypot), breakpoint list, schema types actually needed.
 
 ### 2. Fill placeholders
 
