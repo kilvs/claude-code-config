@@ -4,7 +4,7 @@
 
 ## What it is used for
 Code-built marketing sites where editors want a Webflow-like editor. Every site starts from
-the starter repo (`astro-sanity-starter`); which orgs and clients use it lives in their cards.
+the starter repo, **Symbiote**; which orgs and clients use it lives in their cards.
 
 ## Conventions
 - Start every site from the starter. Its `AGENTS.md` holds the code rules; its README the steps.
