@@ -14,7 +14,6 @@ personal detail left out. Keep what fits, move out what doesn't.
 |---|---|---|
 | `CLAUDE.md` | Your user-level instructions. Linked as `<profile>\CLAUDE.md`. | Every session |
 | `general\how-i-work.md` | Your rules, whatever the client or stack. Starts as a prompt list. | Every session |
-| `stacks\<stack>\` | One playbook per platform or language: Webflow, WordPress, PHP, GSAP, Shopify. | Before building on that stack |
 | `skills\` | Custom skills, one folder each. Index in `skills\README.md`. | Claude Code discovers them |
 | `work\<org>\` | One folder per org you work for: org card, client cards, a `KICKOFF.md` prompt. Start from `work\_template\`. | When working for that org |
 | `memory\` | Claude's auto-memory, shared by every profile. `MEMORY.md` is the index. | Every session |
