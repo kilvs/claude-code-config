@@ -11,7 +11,11 @@ the starter repo (`astro-sanity-starter`); which orgs and clients use it lives i
 - Page builder: a section is a schema (`sanity/schemaTypes/sections/`) plus an Astro component
   (`src/components/sections/`), registered in `PageBuilder.astro`.
 - Studio embedded at `/admin`, server output on Vercel, draft mode by signed cookie.
-- Plain CSS tokens in `global.css`, Client-First style class names. No Tailwind.
+- Plain CSS tokens in `global.css`, Client-First style class names, tokens before new CSS. No
+  Tailwind for client builds; other projects undecided (13th Dec 2026).
+- PageSpeed targets 90 to 100, then 100 for accessibility, best practices and SEO: starter
+  `docs/performance.md` (images, fonts via `npm run fonts`, iframes) and `docs/motion.md`
+  (strict: never hide the first screen; animation tool picked per project).
 - Types from Sanity TypeGen (`npm run typegen`), never hand-written.
 
 ## Building from a design
