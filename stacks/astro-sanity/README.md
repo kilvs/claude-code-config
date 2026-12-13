@@ -18,6 +18,11 @@ the starter repo, **Symbiote**; which orgs and clients use it lives in their car
   (strict: never hide the first screen; animation tool picked per project).
 - Types from Sanity TypeGen (`npm run typegen`), never hand-written.
 
+## Pushing (13th Dec 2026)
+Only the Symbiote template repo (public) goes through pull requests and merges on
+The user's word. Every repo made from it is private: push to `main` and `staging` without asking,
+no pull requests. Pushing `main` deploys to Vercel; that is covered too.
+
 ## Building from a design
 
 Sanity sites are custom per brand. Before coding from Figma, Paper or any design file, scan every
