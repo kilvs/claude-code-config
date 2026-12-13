@@ -23,6 +23,9 @@ Only the Symbiote template repo (public) goes through pull requests and merges o
 The user's word. Every repo made from it is private: push to `main` and `staging` without asking,
 no pull requests. Pushing `main` deploys to Vercel; that is covered too.
 
+## Launch (13th Dec 2026)
+Every build blocks crawlers by default: `robots.txt` returns `Disallow: /` unless `PUBLIC_INDEXABLE=true` is set on the Vercel production environment (previews always block). At launch set it and redeploy. In the template this waits on pull request #12 in the Symbiote repo.
+
 ## Building from a design
 
 Sanity sites are custom per brand. Before coding from Figma, Paper or any design file, scan every
