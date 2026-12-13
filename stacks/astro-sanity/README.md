@@ -19,12 +19,14 @@ the starter repo, **Symbiote**; which orgs and clients use it lives in their car
 - Types from Sanity TypeGen (`npm run typegen`), never hand-written.
 
 ## Pushing (13th Dec 2026)
-Only the Symbiote template repo (public) goes through pull requests and merges on
-The user's word. Every repo made from it is private: push to `main` and `staging` without asking,
-no pull requests. Pushing `main` deploys to Vercel; that is covered too.
+Symbiote template repo (public): the user's own changes skip pull requests (since 13th Dec 2026).
+Commit, then push `staging` and `main` directly, on the user's word. GitHub lets admins past the
+`main` rule; other people and Dependabot still come in by pull request. Every repo made from it
+is private: push to `main` and `staging` without asking, no pull requests. Pushing `main` deploys
+to Vercel; that is covered too.
 
 ## Launch (13th Dec 2026)
-A client build can block crawlers until launch: `robots.txt` returns `Disallow: /` unless `PUBLIC_INDEXABLE=true` is set on the Vercel production environment (previews always block). At launch, set it and redeploy. The Symbiote template itself stays indexable; whether new builds should default to blocked is open (pull request #12, unmerged).
+A client build can block crawlers until launch: `robots.txt` returns `Disallow: /` unless `PUBLIC_INDEXABLE=true` is set on the Vercel production environment (previews always block). At launch, set it and redeploy. Since 13th Dec 2026 this is the template default (pull request #12, merged): every new build starts blocked. The Symbiote template's own site has `PUBLIC_INDEXABLE=true` set and stays indexable.
 
 ## Building from a design
 
