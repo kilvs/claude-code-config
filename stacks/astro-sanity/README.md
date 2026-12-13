@@ -24,7 +24,7 @@ The user's word. Every repo made from it is private: push to `main` and `staging
 no pull requests. Pushing `main` deploys to Vercel; that is covered too.
 
 ## Launch (13th Dec 2026)
-Every build blocks crawlers by default: `robots.txt` returns `Disallow: /` unless `PUBLIC_INDEXABLE=true` is set on the Vercel production environment (previews always block). At launch set it and redeploy. In the template this waits on pull request #12 in the Symbiote repo.
+A client build can block crawlers until launch: `robots.txt` returns `Disallow: /` unless `PUBLIC_INDEXABLE=true` is set on the Vercel production environment (previews always block). At launch, set it and redeploy. The Symbiote template itself stays indexable; whether new builds should default to blocked is open (pull request #12, unmerged).
 
 ## Building from a design
 
