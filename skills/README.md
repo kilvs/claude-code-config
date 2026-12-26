@@ -22,6 +22,8 @@ without the `anthropic-skills:` prefix and wins when they disagree.
 | WordPress | `wordpress-elementor/` | `anthropic-skills:wordpress-elementor` (uploaded 29 Sep 2026; adapted from Jezweb's MIT skill, 29 Sep 2026) |
 | Motion | `gsap/` | `anthropic-skills:gsap` (uploaded 29 Sep 2026; adapted from GreenSock's MIT skills, 29 Sep 2026) |
 | Web apps | `env-files/` | `anthropic-skills:env-files` |
+| Web apps | `sveltekit-app/` | none |
+| Web apps | `rest-api/` | none |
 | React / Next.js | `vercel-react-best-practices/` | `anthropic-skills:vercel-react-best-practices` (uploaded 29 Sep 2026; Vercel, MIT, imported as is 29 Sep 2026) |
 | React / Next.js | `vercel-composition-patterns/` | `anthropic-skills:vercel-composition-patterns` (uploaded 29 Sep 2026; Vercel, MIT, imported as is 29 Sep 2026) |
 | Postgres (Neon) | `neon/` | `anthropic-skills:neon` (uploaded 29 Sep 2026; Neon, Apache 2.0, imported as is 29 Sep 2026) |

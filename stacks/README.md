@@ -13,6 +13,7 @@ the project's `CLAUDE.md` overrides both.
 | `gsap/` | Custom-code motion; skill `gsap`. Webflow motion stays IX3. |
 | `php/` | Modern PHP before the WordPress dialect. |
 | `storepoint/` | Hosted store locator plus Mapbox; `client-setup-guide.md` is the client-ready requirements and plan prices. |
+| `svelte/` | Web apps with SvelteKit, Postgres and AWS. Skill `sveltekit-app`. |
 | `astro-sanity/` | Astro sites on Sanity: page builder, Visual Editing, Vercel. Starter: Symbiote. |
 
 Every stack folder has a `README.md`, the playbook. Sections: What it is used for,
